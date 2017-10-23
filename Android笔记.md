@@ -69,7 +69,7 @@ https://github.com/navasmdc/MaterialDesignLibrary
 >AndroidResources  
 https://github.com/MobDevGroup/AndroidResources
 
->Android博客周刊 
+>Android博客周刊  
 http://www.androidblog.cn/index.php/Source/index/p/1
 
 
